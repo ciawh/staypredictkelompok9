@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel | StayPredict</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="detail-page">
+<header class="top">
+  <a class="back" id="back" href="hotels.html"></a>
+  <a id="home-link" href="index.html"><img src="images/logo.svg" alt="StayPredict, new search" width="622" height="136"></a>
+</header>
+<main class="detail" id="detail">
+  <aside class="trip" aria-label="Your stay and predicted price">
+    <h2>Make your stay count.</h2>
+    <p class="lead">Choose dates and rooms to calculate your total. The nightly prediction uses hotel location and star classification, not dates or guest counts.</p>
+    <div class="tile">
+      <div class="trip-row">
+        <h3>Dates</h3><p id="dates-value"></p>
+        <button type="button" class="link" id="dates" aria-label="Edit dates">Edit</button>
+        <div class="panel calendar single" id="dates-panel" role="group" aria-label="Choose dates" hidden></div>
+      </div>
+      <div class="trip-row">
+        <h3>Guests</h3><p id="guests-value"></p>
+        <button type="button" class="link" id="guests" aria-label="Edit guests">Edit</button>
+        <div class="panel guests" id="guests-panel" role="group" aria-label="Guests and rooms" hidden></div>
+      </div>
+    </div>
+    <div class="tile mini" id="mini"></div>
+    <div class="tile" id="price" aria-live="polite"></div>
+  </aside>
+  <section class="gallery" aria-label="Pictures">
+    <div class="stage" id="stage"></div>
+    <p class="drawn" id="drawn" hidden>Illustration, not the real hotel</p>
+    <div class="strip">
+      <div class="thumbs" id="thumbs"></div>
+      <button type="button" class="next" id="next" aria-label="Next picture"></button>
+    </div>
+  </section>
+  <div class="intro">
+    <div><h1 id="name"></h1><p id="brief"></p></div>
+    <p class="headline-price" id="headline"></p>
+  </div>
+  <section class="info">
+    <div class="tabs" role="tablist" aria-label="Hotel information" id="tabs">
+      <button type="button" role="tab" id="tab-about" aria-controls="tabpanel">About hotel</button>
+      <button type="button" role="tab" id="tab-rooms" aria-controls="tabpanel">Room Type</button>
+      <button type="button" role="tab" id="tab-features" aria-controls="tabpanel">Hotel Feature</button>
+      <button type="button" role="tab" id="tab-reviews" aria-controls="tabpanel">Reviews</button>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="tabpanel" tabindex="0"></div>
+  </section>
+</main>
+<footer class="demo-note" id="price-note"></footer>
+<script src="js/icons.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dataset.js"></script>
+<script src="data/yogyakarta.js"></script>
+<script src="js/insights.js"></script>
+<script src="js/predict.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/hotel.js"></script>
+</body>
+</html>

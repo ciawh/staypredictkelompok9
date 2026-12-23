@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayPredict: hotel prices around the world</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lilac home">
+<main>
+  <h1><img class="logo" src="images/logo.svg" alt="StayPredict" width="622" height="136"></h1>
+  <p class="tagline">Find hotels by location and hotel star rating.</p>
+
+  <form class="search card" action="hotels.html" novalidate>
+    <div class="field">
+      <label for="q">City, destination, or hotel name</label>
+      <div class="control">
+        <input id="q" name="q" type="text" placeholder="Where are you going?" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list">
+      </div>
+      <ul id="suggestions" class="panel suggestions" role="listbox" aria-label="Suggestions" hidden></ul>
+    </div>
+    <div class="field">
+      <label for="rating">Hotel Star Rating</label>
+      <div class="control">
+        <select id="rating" name="rating" aria-label="Hotel star rating">
+          <option value="0">Any star rating</option>
+          <option value="1">1 star and above</option>
+          <option value="2">2 stars and above</option>
+          <option value="3">3 stars and above</option>
+          <option value="4">4 stars and above</option>
+          <option value="5">5 stars</option>
+        </select>
+      </div>
+    </div>
+    <button type="submit" class="primary">Search Hotels</button>
+  </form>
+</main>
+<div class="skyline" id="skyline"></div>
+<footer class="demo-note" id="price-note"></footer>
+<script src="js/icons.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dataset.js"></script>
+<script src="data/yogyakarta.js"></script>
+<script src="js/insights.js"></script>
+<script src="js/predict.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
